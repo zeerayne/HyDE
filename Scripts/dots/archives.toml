@@ -40,7 +40,7 @@ target_root = "/usr/local/share/icons/Bibata-Modern-Ice"
 paths = ["manifest.hl", "hyprcursors"]
 
 [font-cantarell]
-source = "blob+https://gitlab.gnome.org/GNOME/cantarell-fonts/-/package_files/1278/download"
+source = "blob+https://cantarell.gnome.org/releases/cantarell-fonts-0.311.tar.xz"
 version = "v0.311"
 target_root = "${XDG_DATA_HOME}/fonts/cantarell"
 paths = "."
